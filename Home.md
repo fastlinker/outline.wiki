@@ -1,1 +1,1 @@
-.
+[Outline](https://github.com/fastlinker/outline/blob/main/README.md)
